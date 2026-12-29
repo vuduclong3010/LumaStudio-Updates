@@ -1,8 +1,8 @@
 {
   "format": 1,
   "repo": "vuduclong3010/LumaStudio-Updates",
-  "version": "3.7.0",
-  "sha256": "b288a5e6ef2cced6a67944aa2902ac50ea503b708f3adcfaa9358f5623d9c951",
-  "size": 72589,
-  "notes": "3.7.0 · Grok Studio. Chế độ Web dùng hồ sơ trình duyệt riêng, hỗ trợ chép ảnh, prompt và nhận video thủ công. Chế độ API cần khóa riêng, có thể tính phí, tự tạo và lưu MP4 sau khi xác nhận. Lưu mã để tiếp tục, tránh tự gửi lại lượt chưa rõ kết quả. Ảnh mới tối đa 12 MB được lưu thêm bản gốc trên máy."
+  "version": "3.8.0",
+  "sha256": "981b815bb97c829170034f6b7031e4c6db1ba031f431718e555f9cb78ec27939",
+  "size": 49784,
+  "notes": "Luma AI Studio 3.8.0\nGiao diện gọn hơn cho phân tích ảnh hàng loạt, video mẫu và Ghép liền mạch. Giữ so sánh kịch bản trong lô. Lưu TXT trước khi thoát để giữ kết quả phân tích video mẫu. Dữ liệu cũ trên máy được giữ nguyên."
 }
