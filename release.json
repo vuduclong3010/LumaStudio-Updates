@@ -1,8 +1,8 @@
 {
   "format": 1,
   "repo": "vuduclong3010/LumaStudio-Updates",
-  "version": "3.8.0",
-  "sha256": "981b815bb97c829170034f6b7031e4c6db1ba031f431718e555f9cb78ec27939",
-  "size": 49784,
-  "notes": "Luma AI Studio 3.8.0\nGiao diện gọn hơn cho phân tích ảnh hàng loạt, video mẫu và Ghép liền mạch. Giữ so sánh kịch bản trong lô. Lưu TXT trước khi thoát để giữ kết quả phân tích video mẫu. Dữ liệu cũ trên máy được giữ nguyên."
+  "version": "3.9.0",
+  "sha256": "d42458fa3a0586a7b4f1ee959c674a5a379991cc0a5efc1bd29a5e26412a545f",
+  "size": 56871,
+  "notes": "Luma AI Studio 3.9.0\nMở Luma và các trang tìm kiếm trong hồ sơ Google Chrome riêng. Thêm Quản lý tài khoản và Tìm sản phẩm vào ứng dụng chính. Tìm web công khai qua Codex khi tài khoản hỗ trợ, xem nguồn, xuất danh sách sang Notepad và chuyển tư liệu sang hàng đợi có sẵn. Không tự thu thập dữ liệu từ tài khoản đã đăng nhập."
 }
