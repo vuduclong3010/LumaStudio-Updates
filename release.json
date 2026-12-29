@@ -1,8 +1,8 @@
 {
   "format": 1,
   "repo": "vuduclong3010/LumaStudio-Updates",
-  "version": "3.9.0",
-  "sha256": "d42458fa3a0586a7b4f1ee959c674a5a379991cc0a5efc1bd29a5e26412a545f",
-  "size": 56871,
-  "notes": "Luma AI Studio 3.9.0\nMở Luma và các trang tìm kiếm trong hồ sơ Google Chrome riêng. Thêm Quản lý tài khoản và Tìm sản phẩm vào ứng dụng chính. Tìm web công khai qua Codex khi tài khoản hỗ trợ, xem nguồn, xuất danh sách sang Notepad và chuyển tư liệu sang hàng đợi có sẵn. Không tự thu thập dữ liệu từ tài khoản đã đăng nhập."
+  "version": "3.9.2",
+  "sha256": "0b0b9d6be476fd87532e506cb4cf49aab5ce9f5d9892ccdaf326a6b517b5bd09",
+  "size": 58702,
+  "notes": "Luma AI Studio 3.9.2\nTìm sản phẩm trên cả 3 nền tảng chạy song song mặc định. Chọn 1 hoặc 2 nguồn cùng lúc nếu Codex giới hạn. Tạm dừng chỉ chặn nguồn đang chờ. Dừng ngay hủy mọi nguồn đang chạy. Dùng lại kết quả cùng từ khóa, giá, nguồn và giới hạn trong 30 phút của phiên này. Bỏ tích để tìm mới. Giữ lọc giá từ bản 3.9.1."
 }
