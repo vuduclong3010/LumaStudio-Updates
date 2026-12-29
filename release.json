@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "repo": "vuduclong3010/LumaStudio-Updates",
+  "version": "3.6.1",
+  "sha256": "5c9c138b7343af297af882c7e7fa4120ec2202ea8e07205f813c1c8586852f82",
+  "size": 64395,
+  "notes": "3.6.1 · Kiểm tra cập nhật công khai, không cần token hay GitHub CLI. Giữ kiểm tra chữ ký commit, SHA-256, khôi phục phiên bản và các tính năng phân tích ảnh đa luồng của 3.6."
+}
