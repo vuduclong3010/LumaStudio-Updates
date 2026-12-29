@@ -1,8 +1,8 @@
 {
   "format": 1,
   "repo": "vuduclong3010/LumaStudio-Updates",
-  "version": "3.9.2",
-  "sha256": "0b0b9d6be476fd87532e506cb4cf49aab5ce9f5d9892ccdaf326a6b517b5bd09",
-  "size": 58702,
-  "notes": "Luma AI Studio 3.9.2\nTìm sản phẩm trên cả 3 nền tảng chạy song song mặc định. Chọn 1 hoặc 2 nguồn cùng lúc nếu Codex giới hạn. Tạm dừng chỉ chặn nguồn đang chờ. Dừng ngay hủy mọi nguồn đang chạy. Dùng lại kết quả cùng từ khóa, giá, nguồn và giới hạn trong 30 phút của phiên này. Bỏ tích để tìm mới. Giữ lọc giá từ bản 3.9.1."
+  "version": "4.0.0",
+  "sha256": "8cafe898bfb5ee91b13fb7294d6e6d6c511c642721470786c946456d81c88091",
+  "size": 70155,
+  "notes": "Luma AI Studio 4.0.0\n• Tìm bằng Chrome với ba hồ sơ riêng cho Shopee, Facebook và TikTok. Khi phát hiện CAPTCHA, nguồn tương ứng chờ bạn xác minh.\n• Tự cài ChromeDriver trên Windows x64. Lần đầu cần mạng và Chrome 115 trở lên.\n• Xếp hạng Reels, bài viết công khai và video TikTok theo chỉ số hiển thị. Bỏ lọc giá để xem cả nội dung thiếu giá.\n• Phân tích Affiliate qua Codex, đối chiếu sản phẩm theo tỷ trọng Facebook 40%, TikTok 40%, Shopee 20% và gợi ý video 15 giây."
 }
